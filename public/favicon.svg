@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <rect width="64" height="64" rx="16" fill="#18181B" />
+  <path d="M32 12C32 12 46 27.2 46 37.5C46 45.232 39.732 51.5 32 51.5C24.268 51.5 18 45.232 18 37.5C18 27.2 32 12 32 12Z" fill="url(#dropGrad)" />
+  <circle cx="27" cy="36" r="2.2" fill="#18181B" />
+  <circle cx="37" cy="36" r="2.2" fill="#18181B" />
+  <path d="M29.5 40.5C30.8 42 33.2 42 34.5 40.5" stroke="#18181B" stroke-width="2.2" stroke-linecap="round" />
+  <defs>
+    <linearGradient id="dropGrad" x1="18" y1="12" x2="46" y2="51.5" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F472B6" />
+      <stop offset="0.5" stop-color="#FBBF24" />
+      <stop offset="1" stop-color="#34D399" />
+    </linearGradient>
+  </defs>
+</svg>
